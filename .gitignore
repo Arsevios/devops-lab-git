@@ -1,0 +1,9 @@
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.log
+.env
+*.key
+*.pem
+id_rsa*
