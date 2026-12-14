@@ -1,0 +1,14 @@
+[Unit]
+Description=Backup Notes Service
+
+[Service]
+Type=oneshot
+ExecStart=/home/kritos/devops-lab/day02/backup.sh
+
+
+
+
+
+
+
+
